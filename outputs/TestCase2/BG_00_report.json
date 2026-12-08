@@ -1,0 +1,532 @@
+{
+  "image": "BG_00",
+  "global_alignment_offset_xy": [
+    8,
+    8
+  ],
+  "global_alignment_edge_cosine": 0.655,
+  "summary": {
+    "visible_in_cad": 8,
+    "present_in_real": 6,
+    "absent_in_real": 2,
+    "occluded_in_cad": 24,
+    "absent_parts": [
+      "Bolts_M8_2",
+      "Bolts_M8_1"
+    ]
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "part_name": "Side cover 2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 2,
+      "part_name": "Side cover-1",
+      "status": "PRESENT",
+      "confidence": 0.9733,
+      "pixel_area": 543868,
+      "edge_cosine": 0.5159,
+      "deep_cosine": 0.8198,
+      "cad_interior_grad": 4.49,
+      "real_interior_grad": 3.18,
+      "object_brightness_diff": 2.43,
+      "local_shift_xy": [
+        -4,
+        16
+      ]
+    },
+    {
+      "stencil_value": 3,
+      "part_name": "Large_washer-2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 4,
+      "part_name": "Large_washer-3",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 5,
+      "part_name": "Large_washer-4",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 6,
+      "part_name": "Large_washer-5",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 7,
+      "part_name": "Large_washer-1",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 8,
+      "part_name": "Small_Washer_2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 9,
+      "part_name": "Small_Washer_1",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 10,
+      "part_name": "Nuts_M10_5",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 11,
+      "part_name": "Nuts_M10_4",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 12,
+      "part_name": "Nuts_M10_3",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 13,
+      "part_name": "Nuts_M10_2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 14,
+      "part_name": "Nuts_M10_1",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 15,
+      "part_name": "Bolts_M10_5",
+      "status": "PRESENT",
+      "confidence": 0.9546,
+      "pixel_area": 4079,
+      "edge_cosine": 0.5375,
+      "deep_cosine": 0.5203,
+      "cad_interior_grad": 13.09,
+      "real_interior_grad": 34.26,
+      "object_brightness_diff": -8.89,
+      "local_shift_xy": [
+        4,
+        20
+      ]
+    },
+    {
+      "stencil_value": 16,
+      "part_name": "Bolts_M10_4",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 17,
+      "part_name": "Bolts_M10_3",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 18,
+      "part_name": "Bolts_M10_2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 19,
+      "part_name": "Bolts_M10_1",
+      "status": "PRESENT",
+      "confidence": 0.9441,
+      "pixel_area": 4714,
+      "edge_cosine": 0.463,
+      "deep_cosine": 0.591,
+      "cad_interior_grad": 11.84,
+      "real_interior_grad": 25.24,
+      "object_brightness_diff": 46.36,
+      "local_shift_xy": [
+        -4,
+        8
+      ]
+    },
+    {
+      "stencil_value": 20,
+      "part_name": "Nuts_M8_6",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 21,
+      "part_name": "Nuts_M8_5",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 22,
+      "part_name": "Nuts_M8_4",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 23,
+      "part_name": "Nuts_M8_3",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 24,
+      "part_name": "Nuts_M8_2",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 25,
+      "part_name": "Nuts_M8_1",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 26,
+      "part_name": "Bolts_M8_6",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 27,
+      "part_name": "Bolts_M8_5",
+      "status": "OCCLUDED_IN_CAD",
+      "confidence": 1.0,
+      "pixel_area": 0,
+      "edge_cosine": 0.0,
+      "deep_cosine": 0.0,
+      "cad_interior_grad": 0.0,
+      "real_interior_grad": 0.0,
+      "object_brightness_diff": 0.0,
+      "local_shift_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "stencil_value": 28,
+      "part_name": "Bolts_M8_4",
+      "status": "PRESENT",
+      "confidence": 0.9002,
+      "pixel_area": 11897,
+      "edge_cosine": 0.4039,
+      "deep_cosine": 0.5505,
+      "cad_interior_grad": 3.55,
+      "real_interior_grad": 37.94,
+      "object_brightness_diff": 2.43,
+      "local_shift_xy": [
+        20,
+        4
+      ]
+    },
+    {
+      "stencil_value": 29,
+      "part_name": "Bolts_M8_3",
+      "status": "PRESENT",
+      "confidence": 0.9341,
+      "pixel_area": 11580,
+      "edge_cosine": 0.4563,
+      "deep_cosine": 0.5727,
+      "cad_interior_grad": 3.7,
+      "real_interior_grad": 38.88,
+      "object_brightness_diff": -4.84,
+      "local_shift_xy": [
+        4,
+        20
+      ]
+    },
+    {
+      "stencil_value": 30,
+      "part_name": "Bolts_M8_2",
+      "status": "ABSENT",
+      "confidence": 0.6937,
+      "pixel_area": 12170,
+      "edge_cosine": 0.3421,
+      "deep_cosine": 0.5759,
+      "cad_interior_grad": 1.26,
+      "real_interior_grad": 10.65,
+      "object_brightness_diff": -3.21,
+      "local_shift_xy": [
+        16,
+        20
+      ]
+    },
+    {
+      "stencil_value": 31,
+      "part_name": "Bolts_M8_1",
+      "status": "ABSENT",
+      "confidence": 0.6228,
+      "pixel_area": 12331,
+      "edge_cosine": 0.3704,
+      "deep_cosine": 0.5412,
+      "cad_interior_grad": 2.44,
+      "real_interior_grad": 15.99,
+      "object_brightness_diff": 1.84,
+      "local_shift_xy": [
+        20,
+        12
+      ]
+    },
+    {
+      "stencil_value": 32,
+      "part_name": "Box",
+      "status": "PRESENT",
+      "confidence": 0.9528,
+      "pixel_area": 1683405,
+      "edge_cosine": 0.474,
+      "deep_cosine": 0.7444,
+      "cad_interior_grad": 4.32,
+      "real_interior_grad": 4.75,
+      "object_brightness_diff": 0.42,
+      "local_shift_xy": [
+        12,
+        12
+      ]
+    }
+  ]
+}
